@@ -1,4 +1,4 @@
-# Surv Engine
+# [`SurvEngine`](https://github.com/survengine/survengine)
 
 Is a scene-based game engine, written in C.
 
